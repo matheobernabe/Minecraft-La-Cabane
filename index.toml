@@ -1578,11 +1578,6 @@ hash = "e5052e0fcba9af1e3c6c0734829b441bc5a23012108bf203ca01825ca12ff6b1"
 metafile = true
 
 [[files]]
-file = "mods/createnuclear.pw.toml"
-hash = "8dcf61121613977f608e8cb6c961fba0866721efe44423faec08abda8b2a20f9"
-metafile = true
-
-[[files]]
 file = "mods/creativecore.pw.toml"
 hash = "067067f4e296b49aca18b107a2ef4a127b5624cd605614907d37392b035ca613"
 metafile = true
