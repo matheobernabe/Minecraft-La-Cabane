@@ -1,13 +1,13 @@
 name = "Cozy's Improved Cats"
-filename = "cozys-improved-cats-2.2.0-neoforge-1.21.1.jar"
+filename = "cozys-improved-cats-2.3-neoforge-1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/5MaZBjPT/versions/CxPjLYOj/cozys-improved-cats-2.2.0-neoforge-1.21.1.jar"
+url = "https://cdn.modrinth.com/data/5MaZBjPT/versions/GsnzLIwo/cozys-improved-cats-2.3-neoforge-1.21.1.jar"
 hash-format = "sha512"
-hash = "3cec7f1fb56fafd770a1659b45b585436d7ad80acf3b565a0fa589d1467a736e509f0a71f8adae93478446713b308b911cc2100c79354692b6f99448d8288a0d"
+hash = "e04b30cbbc7f0a58f5cbd79f09bde8eb768489d99a7ba1dee0c15297af799c699e3ec7ca44110613b42274e4447a97fb6f0e5aeff069408b8d8f9104e9fadba1"
 
 [update]
 [update.modrinth]
 mod-id = "5MaZBjPT"
-version = "CxPjLYOj"
+version = "GsnzLIwo"

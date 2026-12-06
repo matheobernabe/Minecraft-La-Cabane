@@ -1,13 +1,13 @@
 name = "Infernal Expansion Redux"
-filename = "infernalexp-neoforge-1.21.1-0.3.21.jar"
+filename = "infernalexp-neoforge-1.21.1-0.3.22.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "5751c6c3bf5c1faf42c6b3549e07783437622781"
+hash = "7380244e31ca04f9300110293c455d442828cf48"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 9678487
+file-id = 9695579
 project-id = 1407992

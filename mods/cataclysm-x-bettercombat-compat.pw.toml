@@ -1,13 +1,13 @@
 name = "Cataclysm & BetterCombat - Compatibility"
-filename = "cataclysm_compat_1.21.1-1.0.2.jar"
+filename = "cataclysm_compat-1.1.0.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/53TJSd8P/versions/CGWHkq5m/cataclysm_compat_1.21.1-1.0.2.jar"
+url = "https://cdn.modrinth.com/data/53TJSd8P/versions/WxoB3B1H/cataclysm_compat-1.1.0.jar"
 hash-format = "sha512"
-hash = "34dc455e184632bd0b53d835626a382b9694e11aae30d9a9e67b0bfd3b058d285a92cfd8b2227024da2e5c813ab38581880cd2d655748d271a8e31dabfe97ea9"
+hash = "2e1368d0671506f4a1707f298376c1221539fba6678030ac11d5bbf216b41cacae61cbec8da66e30f753e4d1df01f3b7dabe1aba6cb7d1ee27b91ccd9e9041de"
 
 [update]
 [update.modrinth]
 mod-id = "53TJSd8P"
-version = "CGWHkq5m"
+version = "WxoB3B1H"
