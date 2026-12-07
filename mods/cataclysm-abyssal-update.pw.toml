@@ -1,0 +1,13 @@
+name = "Cataclysm : Abyssal Update"
+filename = "cataclysmabyssalupdate-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d0d8fc4c5e71f244a43df1db539c2c8c0a239a28"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9929744
+project-id = 1837510
