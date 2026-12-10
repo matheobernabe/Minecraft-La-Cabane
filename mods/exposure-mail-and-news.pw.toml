@@ -1,0 +1,13 @@
+name = "Exposure: Mail and News"
+filename = "exposure_mail_and_news-neoforge-1.21.1-1.0.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7d0575df0653d1fe18fc387debcc2f7a30b2be4f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9324372
+project-id = 1758057

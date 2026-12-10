@@ -1,13 +1,13 @@
 name = "Cobblemon Raid Dens"
-filename = "cobblemonraiddens-neoforge-0.14.4+1.21.1.jar"
+filename = "cobblemonraiddens-neoforge-0.14.5+1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/GebWh45l/versions/v0O06Oim/cobblemonraiddens-neoforge-0.14.4%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/GebWh45l/versions/6kE8QUvF/cobblemonraiddens-neoforge-0.14.5%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "cd34ab7332247fa5c868359e9a3dcf88459496fd433ea6d25be18403369026847b8337711473648f6dc99a6142a2c029db4c8478ac6f03cb4453b4d5aa38a266"
+hash = "f9ce9e24b52aba5af048882602bd03ea4ca9121ca215a106f10d98e823ee69124dd72b48be312393b6f6fd486489538d991335c15e214a23af6192bb48f6f7da"
 
 [update]
 [update.modrinth]
 mod-id = "GebWh45l"
-version = "v0O06Oim"
+version = "6kE8QUvF"

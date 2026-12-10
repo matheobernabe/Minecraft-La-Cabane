@@ -1,0 +1,13 @@
+name = "Hooked"
+filename = "hooked-neoforge-2.0.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RoLsCIqN/versions/iciZ2Vbc/hooked-neoforge-2.0.3.jar"
+hash-format = "sha512"
+hash = "e994b9582379b6078ff09e6145833620d4a50b56f3f7d25ecd96f4aa17e43e51dd1dcd3e08469c88969605f04e93a0196006739df32ca08b5d97dd22c22780a6"
+
+[update]
+[update.modrinth]
+mod-id = "RoLsCIqN"
+version = "iciZ2Vbc"
