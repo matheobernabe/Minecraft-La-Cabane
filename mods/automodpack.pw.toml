@@ -1,13 +1,13 @@
 name = "AutoModpack"
-filename = "automodpack-5.0.0-rc.7.jar"
+filename = "automodpack-5.0.0-rc.8.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/k68glP2e/versions/s49Ma0rZ/automodpack-5.0.0-rc.7.jar"
+url = "https://cdn.modrinth.com/data/k68glP2e/versions/bIxP6UeN/automodpack-5.0.0-rc.8.jar"
 hash-format = "sha512"
-hash = "29aeedfac5b4dec1f62d4ccba574c34aaccbe0f5b7be81c4a046c8c59b77eff9207c99d4dda372df753bb19fe1bc5479d8cc9186f6737b83c97cae92445f9ff1"
+hash = "fcf09c6caf44a29ce9cb1d520231ffa9fe202b8ea863d0e6487ed60139b89e4da30abda1e294715c9f15e06700bfacd956c038d4908324c464abdd68f9379298"
 
 [update]
 [update.modrinth]
 mod-id = "k68glP2e"
-version = "s49Ma0rZ"
+version = "bIxP6UeN"

@@ -1,13 +1,13 @@
 name = "Brecher's Gym Trainers - Cobblemon"
-filename = "brecher_trainers-3.3.0-1.21.1_neoforge.jar"
+filename = "brecher_trainers-3.3.2-1.21.1_neoforge.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "3ab81c7c6fee38c11c46cf4878b4c613c76f958a"
+hash = "65abe368242f73c0ca74fbf73de649f5571f3dd4"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 10172607
+file-id = 10212075
 project-id = 1417287
