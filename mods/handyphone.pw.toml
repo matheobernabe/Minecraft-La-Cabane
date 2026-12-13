@@ -1,0 +1,13 @@
+name = "Migzu's HandyPhone"
+filename = "handyphone-1.7.0-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2b0c5742a8936a14d3a415cbcbbeaafb62f20278"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10207563
+project-id = 1829039

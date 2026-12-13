@@ -1698,6 +1698,11 @@ hash = "e7a5d6852befbfa5d45fb38046162142df8d4865fb8bcd5fa388e047ce206855"
 metafile = true
 
 [[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "dbb62ffcdfe6b30267d22bba9e758a3d5c3a429cc75df5bc4ec7d85af2205a37"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
 metafile = true
@@ -1760,6 +1765,11 @@ metafile = true
 [[files]]
 file = "mods/handcrafted.pw.toml"
 hash = "0004feab868f7b873c12db05aae0d0dac6c87b497490b48bb66480e7c8d0f340"
+metafile = true
+
+[[files]]
+file = "mods/handyphone.pw.toml"
+hash = "33937f0751947e39ed62587c7d5546bbbc2a092ec8e9c2f8a6eef357ca0d3969"
 metafile = true
 
 [[files]]
@@ -1835,6 +1845,11 @@ metafile = true
 [[files]]
 file = "mods/kambrik.pw.toml"
 hash = "8a5e76693f22343bb2306011ad8018337971256a6f3b25cb03680b1d7d7470c1"
+metafile = true
+
+[[files]]
+file = "mods/konkrete.pw.toml"
+hash = "054a1887da4f14b791910660a2a7a2035ac1382461b881a65fe07b224c03735f"
 metafile = true
 
 [[files]]
@@ -1985,6 +2000,11 @@ metafile = true
 [[files]]
 file = "mods/mapcolonies-minecolonies-addon-for-xaeros-minimap.pw.toml"
 hash = "0646b2ecf8155a3033d16dbc3256cb530342e5396cea6443bff8586d12907c9e"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "d7ff27bf5e0c0bd5ede8303d5a41cec193f700292c78c86ad6812a5193f013d9"
 metafile = true
 
 [[files]]
