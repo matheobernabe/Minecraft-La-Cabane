@@ -1334,7 +1334,7 @@ metafile = true
 
 [[files]]
 file = "mods/automodpack.pw.toml"
-hash = "61c9fcef57dd7f1026bf367963a787d1e6f974a3610545c8f74725d7e24f4ff8"
+hash = "dc856cbada8b67f560826d371b8eda4e26d21b691dd9bb239d79fc637f9e4870"
 metafile = true
 
 [[files]]
