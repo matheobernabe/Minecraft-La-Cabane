@@ -813,6 +813,14 @@ file = "config/fancymenu/assets/panel_brown.png"
 hash = "cee150c027a65cd2933d18c7d86083bd7713d7f792037299a9c6561811c9fba7"
 
 [[files]]
+file = "config/fancymenu/assets/pixel-sunset-lake.1920x1080.mp4"
+hash = "8dd5aded6fdfc551d2b2888e1556ff20edc3ca875515cdbdcbe55fa498b59221"
+
+[[files]]
+file = "config/fancymenu/assets/pixel-sunset-lake.3840x2160.mp4"
+hash = "9157c09d3db40485971299c9918c114d450f3bf00652d09b24bfca933b1aa944"
+
+[[files]]
 file = "config/fancymenu/assets/stup.ogg"
 hash = "68209d27cc879248608d6cec880d86a28bd9f021bf4d07fd93603cada2f21aab"
 
@@ -834,7 +842,7 @@ hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "94a073f21935dff98e1c7b7848a86f9068e358a5362687b885538138a2f3ccf7"
+hash = "12917a3ac36b013e765e693a601e7e9ff2c85a9da3ff332a26a28ce3b9cfbc45"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
@@ -846,7 +854,7 @@ hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "9280868809de8db44ee1b70d34589b2f891b5dc3e6e64bad031c61cafcf3db8e"
+hash = "13c3bcd240c66cf8a905b4dea11da33414d7e1d0681b0dba81fbb1f17b192255"
 
 [[files]]
 file = "config/fancymenu/ui_themes/cherry_blossom.json"
