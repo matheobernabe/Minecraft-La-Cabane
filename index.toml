@@ -1391,6 +1391,546 @@ hash = "ee66efb9eae03c2f060086e26c9d9e4a9fbece4cd1f8fc92dfbf2771f3bad296"
 metafile = true
 
 [[files]]
+file = "emotes/Бег (Передвижение).emotecraft"
+hash = "eaa2e403bf8bbd933f9f90cf39dc299a1523f5cad7dadeed1c0b2e0308df6695"
+
+[[files]]
+file = "emotes/Боевая поза с луком.emotecraft"
+hash = "c4d395a01db05a1da87a583ed4e56e15d4c8684a2aa10680aaf2e8019abe1956"
+
+[[files]]
+file = "emotes/Боевая поза с мечами.emotecraft"
+hash = "f9e9f3098f11e4e497597b295f998a2b88ded8527b9a0d90c5601fe1d361d279"
+
+[[files]]
+file = "emotes/Боевая поза с щитом.emotecraft"
+hash = "6a7489342417ad29fdb02e5dcd71744e1253ad7a1abc0592911be39106febd5f"
+
+[[files]]
+file = "emotes/Боевая поза.emotecraft"
+hash = "3baab0eee9781297506a39f8329fb50110f4e3196c087533440207e4633d2d55"
+
+[[files]]
+file = "emotes/Боль в животе.emotecraft"
+hash = "2c95955b038bbb18e0c867621ff65f4fdcff03c48122e8cc830e0b5a713e7d3c"
+
+[[files]]
+file = "emotes/Водоворот рук (Танец).emotecraft"
+hash = "be7bdf53f87f5a35db4374535d5989dbb47b8b5542453ae13a72116d1ef19b5a"
+
+[[files]]
+file = "emotes/Воздушный поцелуй.emotecraft"
+hash = "a07c5840851a5ffac84fe27a965b5268f4e4bbcd658a8c434d17a5a6145b96bc"
+
+[[files]]
+file = "emotes/Возмущение.emotecraft"
+hash = "dc6958afec02ec3828d25cdec05e7f6138769986420a7a931413820fad7ccad0"
+
+[[files]]
+file = "emotes/Встать на колени с руками назад.emotecraft"
+hash = "f058f62b4c95ecb6feb599d47533450361af12254d3df6cb21bed1b95edc4f20"
+
+[[files]]
+file = "emotes/Встать на колени.emotecraft"
+hash = "2ff432032f0ecac91500129495221a3fdb0611043d43cd0d786baabf6d35cd11"
+
+[[files]]
+file = "emotes/Встать на колено.emotecraft"
+hash = "795ee33298d4ade050a7cbf8104a0f57ac117b52d744e018a3dd25c4fcbe9e94"
+
+[[files]]
+file = "emotes/Встать раком.emotecraft"
+hash = "02cffea6cb0feda5edec2c8b376e9d414d44cd1eb9afc013dafeb7bc5e5ebc28"
+
+[[files]]
+file = "emotes/Выпить воды.emotecraft"
+hash = "a0a15d2c866e239d041c0967037b35f41e213c689f33cdff1d41e3d5dc15ba32"
+
+[[files]]
+file = "emotes/Головное торнадо (Танец).emotecraft"
+hash = "82dfcb76dc9c85cecfde3afe6647d82d6c77b48e665c5be6169a5e24e74341c1"
+
+[[files]]
+file = "emotes/Грустная походка (Передвижение).emotecraft"
+hash = "51a00820bf21f60eb385b87fed50878bbe3ec4379cdbd63902e3aa3bc8ba4434"
+
+[[files]]
+file = "emotes/Да.emotecraft"
+hash = "de7fe60402a5fb58ff48c20e4c0b866c5d2fd96b4b2404ca6d0702b789cfd8c9"
+
+[[files]]
+file = "emotes/Двигай задом (Танец).emotecraft"
+hash = "54223481c15ecb7ac404654c739ec389fc2915e60646bafe4387dbf51caffac5"
+
+[[files]]
+file = "emotes/Держать микрофон двумя руками.emotecraft"
+hash = "01543c6e4b1e7bb4829403ae4c1e8842939446cee35dd20e6c82c73bad09adce"
+
+[[files]]
+file = "emotes/Держать микрофон.emotecraft"
+hash = "3cc2d19d1c497b3a98ba7b5d33e8d286f910b4978d4f7cf8a78dfcbab3559718"
+
+[[files]]
+file = "emotes/Держаться за руки (Левая рука) (Парная эмоция).emotecraft"
+hash = "52ef76210a835878a759630df9cae734bbc399e2c0554dbcc9c33b0f4316e38e"
+
+[[files]]
+file = "emotes/Держаться за руки (Правая рука) (Парная эмоция).emotecraft"
+hash = "5dc996c85ff51e0e0e1a1f88f1893c650ca5f93010a430529648d50d301926a2"
+
+[[files]]
+file = "emotes/Держи.emotecraft"
+hash = "c4194b12f92bde0db24f76a38ce295f83e01ad0def8e9e25568dd7f85e5c6921"
+
+[[files]]
+file = "emotes/Добивание.emotecraft"
+hash = "57ad1cd64d9d9efbe52f9d8c5795ae71c593d89a23fc3d0a9219cef30ae3e6e1"
+
+[[files]]
+file = "emotes/Дрожащая походка (Передвижение).emotecraft"
+hash = "e46a61c2ff1a698140ee40281e5ee36c7e0444c012d1a51ebcf4ede9b8b9e715"
+
+[[files]]
+file = "emotes/Думать.emotecraft"
+hash = "fefee619717833a38e0834f37a71d105a4d2e81e46c08f6e074a8eb5c41aa695"
+
+[[files]]
+file = "emotes/Дэб.emotecraft"
+hash = "96e644a8936ca4b1848122c1d1d71ba986650437bc794106fb197febbcf1d9c9"
+
+[[files]]
+file = "emotes/Жизнерадостная походка (Передвижение).emotecraft"
+hash = "aa575fd98606006401faf6fec2a5ef0ed7e9ad3f9e2cf71f2d803d7a8a5bd5ea"
+
+[[files]]
+file = "emotes/Задумчиво сидеть (Прямые ноги).emotecraft"
+hash = "290cbe707203bb6ae154e14c3d7952403f0c92b6a75bf63990f9c785b1cfb62f"
+
+[[files]]
+file = "emotes/Задумчиво сидеть (Согнутые ноги).emotecraft"
+hash = "6ad6a0e73401711a2c4381082e74dc738e0f1a4764d934ceb052b3bcb702d9e9"
+
+[[files]]
+file = "emotes/Защемление спины.emotecraft"
+hash = "27b6eee29f7d4f0c626c4a5b7be68050f14db475dc0bec938704ebc5740b24d4"
+
+[[files]]
+file = "emotes/Злобно разговаривать.emotecraft"
+hash = "204a874416aff0cda20646e9ce28e0618e5893e483b0c0920b087805c5bae9fc"
+
+[[files]]
+file = "emotes/Злостный отказ.emotecraft"
+hash = "80497c35f57b80cf9b448d2df90c3fe71ce4a492ebaf14d1059c37affc3be883"
+
+[[files]]
+file = "emotes/Искать в куче.emotecraft"
+hash = "b02fb1db7ef0972ca3e0cffb3251547be57917cf7c848646adcfead719d6b25c"
+
+[[files]]
+file = "emotes/Камень Ножницы Бумага.emotecraft"
+hash = "af2faa5ddd48f231aef57c32e5160688fa951f323f2902c9f162cd9a2bc744c9"
+
+[[files]]
+file = "emotes/Ковать.emotecraft"
+hash = "2b9861ada494954965639d9ea0a9f7208ede79a9ad460249df2020350427f963"
+
+[[files]]
+file = "emotes/Красться (Передвижение).emotecraft"
+hash = "8e0ffcea30bf0cbcb5c5b49d5e21ecba388ba78f66220cf08d8797c4cfe3a746"
+
+[[files]]
+file = "emotes/Круто выпить воды.emotecraft"
+hash = "b795dec8c2f15bd35475e35359ff9f88503694df884852be81153f627522136f"
+
+[[files]]
+file = "emotes/Курить опираясь о стену.emotecraft"
+hash = "c162421f6bf3344b78d1cdd7e8fd1ac39819b93444707cb6edce95ba029d5e96"
+
+[[files]]
+file = "emotes/Курить.emotecraft"
+hash = "5c9be64b0b612e87f3d45db954edd24bf2dc3e5d95fc45e431bfe49180bd02a5"
+
+[[files]]
+file = "emotes/Лежать боком (Левая сторона).emotecraft"
+hash = "67e2c4a0083cc91becaa8d85b2ec6945ffdb68eb6b86abc9f3e6ff00a7827a06"
+
+[[files]]
+file = "emotes/Лежать боком (Правая сторона).emotecraft"
+hash = "f723d9efaf0b100f2b431477a2c376adb1543f40695712b7048064ebc5737719"
+
+[[files]]
+file = "emotes/Лежать на животе.emotecraft"
+hash = "d2f080bd0cdaec2c6b17ac8c55722c80f1d8ad581d894f4a1d5466c9c159a285"
+
+[[files]]
+file = "emotes/Лежать с руками за головой.emotecraft"
+hash = "a190def652ff026438f01aab162f92030397d1dc4b3b6735da3966433c12b181"
+
+[[files]]
+file = "emotes/Лежать.emotecraft"
+hash = "b9d2b0ef1499711c488488bfdfd274fe2839b933a81b7f9e22f823ce895df6c4"
+
+[[files]]
+file = "emotes/Люблино (Передвижение).emotecraft"
+hash = "dd28fff2cafd51dec8f25fba19980e98f7fada4fc5747eea5caf206233b07269"
+
+[[files]]
+file = "emotes/Мастурбировать.emotecraft"
+hash = "4609e1cd8508000806ba4f6223c515140a12780d2062f24b95ca86add06873ce"
+
+[[files]]
+file = "emotes/Махать мечом.emotecraft"
+hash = "a10be3f631829e0c64821a19f0a07274501ab586f2b8267f18d33e5b8bcfd23d"
+
+[[files]]
+file = "emotes/Махать рукой.emotecraft"
+hash = "b1f52f455020a914e7e45395fc8209f07a3a8f2c90b4a875744d75e56eab9896"
+
+[[files]]
+file = "emotes/Модельная поза (1 Вариант).emotecraft"
+hash = "8cf5c862a3cb6e3cf2368051384e5a5f30b457500e18c174a82daef4e1e53941"
+
+[[files]]
+file = "emotes/Модельная поза (2 Вариант).emotecraft"
+hash = "eaffc4c93ea0beb408ec08ee77dbcd9a22940150089e66d7762885436fc500f7"
+
+[[files]]
+file = "emotes/Модельная поза (3 Вариант).emotecraft"
+hash = "3a0a40eb68286a57ceadbd7592808551fce9ceed051b8f1df0d054842bd95941"
+
+[[files]]
+file = "emotes/Модельная поза (4 Вариант).emotecraft"
+hash = "10092669273465fbe5d241b97a7a3e8d62da0d6b56d47c56ed9567c0f2bfc84e"
+
+[[files]]
+file = "emotes/Модельная поза (5 Вариант).emotecraft"
+hash = "4e6897cb9774e8a5fec8e31016944587158a41a80175c2302bc09bbba39db4c7"
+
+[[files]]
+file = "emotes/Модельная поза (6 Вариант).emotecraft"
+hash = "520fedb87a2defe8442820b1452318fe6ece7dcde48dd4ee8f117bce691d14ec"
+
+[[files]]
+file = "emotes/Модельная поза (7 Вариант).emotecraft"
+hash = "f56a1e71b8a79ceae9ac8ab1e2721438f03149a2c706e37befd7abdec9c7b0e9"
+
+[[files]]
+file = "emotes/Модельная поза (8 Вариант).emotecraft"
+hash = "5f881a3df3a250e0c20b609be1e84d5309572419db2ecfdc2e06533e8efbb6e2"
+
+[[files]]
+file = "emotes/Модельная поза (9 Вариант).emotecraft"
+hash = "32dc9bf6ba8152dc0602e1c98fd5d9f5791e45a13d1d09cb9951c55da0e87715"
+
+[[files]]
+file = "emotes/Неваляшка (Танец).emotecraft"
+hash = "53c09bf0457ee929cacf3f4480ea6c2e0fc10b3947b9f799a2d012a066a88867"
+
+[[files]]
+file = "emotes/Нет.emotecraft"
+hash = "c52a1374cb6fcb1968f56ec5226a35660dd2d1d5d44805fd1265f8a24cb8f2a4"
+
+[[files]]
+file = "emotes/Облокотиться спиной на блок.emotecraft"
+hash = "143f6b381b2299af3131b1df0dc18adca6cb51ddd1adde53ed147bd8c50e76e3"
+
+[[files]]
+file = "emotes/Обнять сидя (Парная эмоция).emotecraft"
+hash = "84babf61697322c8aab7ef2aaf771cf9e658055b29e79e66d0de64f1c46caa70"
+
+[[files]]
+file = "emotes/Обычная походка (Передвижение).emotecraft"
+hash = "38b3b971f47feafca1ff3ddf6aa4100c29b99f9294ecd2f4b841417800f7cee9"
+
+[[files]]
+file = "emotes/Ожидание забега.emotecraft"
+hash = "7c822770997bd2d20ce2dc6f670198f2a22a657cdc35551aed8fa773f5fc61be"
+
+[[files]]
+file = "emotes/Ожидать у стены.emotecraft"
+hash = "446b323c3c320e6ab5a7ae77bf9a0ae83b5f6f69e5639d77dae5f1c1e4b4f386"
+
+[[files]]
+file = "emotes/Опереться локтём о стену (Левая рука).emotecraft"
+hash = "176c579149a7a6dcb0a1e82f79a8cafdbaa3fe163396c57012b946fe0885cd51"
+
+[[files]]
+file = "emotes/Опереться локтём о стену (Правая рука).emotecraft"
+hash = "6b2e99a5f28084f3e4897b836f2ee856e992a7b7f8ab241307013fc830c4c0d6"
+
+[[files]]
+file = "emotes/Опереться локтём об блок (Левая рука).emotecraft"
+hash = "f39b0c23c2aa7907cfc8f25e645e39214c56aa40a7b9df31dc828b5221c27508"
+
+[[files]]
+file = "emotes/Опереться локтём об блок (Правая рука).emotecraft"
+hash = "c6809c39fa533b4967f134c7327d1e6b3d5e3c2adbea207d0d748a5b0da4d02a"
+
+[[files]]
+file = "emotes/Опереться прямой рукой о стену (Левая рука).emotecraft"
+hash = "3efe470e7564d252f423afc3ffa192076fedcb08b55b781a808df065a3f669bc"
+
+[[files]]
+file = "emotes/Опереться прямой рукой о стену (Правая рука).emotecraft"
+hash = "76c07c211cd218e81461700ae78764db39cde461bacebad9a26946c8f3f8b0d4"
+
+[[files]]
+file = "emotes/Отдать честь (1 Вариант).emotecraft"
+hash = "48052197b9313a87f10122e678672689f01cd40248b6b5f9f61e8b3e2c6efba7"
+
+[[files]]
+file = "emotes/Отдать честь (2 Вариант).emotecraft"
+hash = "d24d22707e53d43d55ba4094bf38db3069a74b52dd087db958f022a5a25c5525"
+
+[[files]]
+file = "emotes/Отжимания (Спорт).emotecraft"
+hash = "b6fdd888f9b62bcdfc5fa532da3cdcda84a031f2a0d598238d4fe5625f133408"
+
+[[files]]
+file = "emotes/Перебинтовать руку.emotecraft"
+hash = "facdb19954bb19a94d8e7d16233fdb23fac3c14c4d566f6b1b7c488bc2c56fba"
+
+[[files]]
+file = "emotes/Перечеркнуть горло.emotecraft"
+hash = "73e3edc8e433ac547255953546bb8327ebac8d8a1d262c7c6da09783efd42fc5"
+
+[[files]]
+file = "emotes/Петь в микрофон.emotecraft"
+hash = "395a8083bf5258ad111e6bb9ec22908ec3e8281f394934219ee919f781e83f17"
+
+[[files]]
+file = "emotes/Печатать на клавиатуре.emotecraft"
+hash = "7b14f9d01ea9b17e93ebdf384821ccd544d3def6fcf87f80147fdbf2b844db15"
+
+[[files]]
+file = "emotes/Писать.emotecraft"
+hash = "e1e5a3a51d2d858e8d73cc23dd7286546339934b3105fcba0f5c32d8aac001c5"
+
+[[files]]
+file = "emotes/Плавать (Передвижение).emotecraft"
+hash = "090e536cc0a4fb3e96686b35c7152db714e92e71df30df3880b94f9ecd9fda53"
+
+[[files]]
+file = "emotes/Подозвать.emotecraft"
+hash = "06d72f268b0651aabc0d6b869dc712bd0ff2fed60d608bf04f508762fc6d556e"
+
+[[files]]
+file = "emotes/Пожать плечами.emotecraft"
+hash = "6a00d0c2a3eb6608352934da10e0e80eb8291a8eac76a9402b4c171147fecdbe"
+
+[[files]]
+file = "emotes/Пожимание плечами (Танец).emotecraft"
+hash = "d43c22c0d58fc3306198cc9f4b931f9b3020dd76052e325312d96b944369c273"
+
+[[files]]
+file = "emotes/Поклоняться.emotecraft"
+hash = "6e2c021ab6197cb3a2eb98ed063cc34039a52dd50b3f942a1674ba110a2cc765"
+
+[[files]]
+file = "emotes/Ползти (Передвижение).emotecraft"
+hash = "fcc72f72055856a3e3cd76033b0b725a81c5cf83260b059c34847a4423b791e2"
+
+[[files]]
+file = "emotes/Послать.emotecraft"
+hash = "88026229db2f3c1643ec7c58bfb2b1797adf3c90aa30e351ee4575b56efcc26d"
+
+[[files]]
+file = "emotes/Посмеяться.emotecraft"
+hash = "0d1c9870fb969118bdcb5c65650a65eccdd512ab0a784136b2de3a74e9016d85"
+
+[[files]]
+file = "emotes/Привет.emotecraft"
+hash = "2f8ce1c0a6355612573d233e17a72d0f22f4f5e9347b253e6bfc767d66c2004e"
+
+[[files]]
+file = "emotes/Приседания (Спорт).emotecraft"
+hash = "14561044acc014ea4b3d9c0d25b3e352ad74c800c3dbadbd50abf408d7811c37"
+
+[[files]]
+file = "emotes/Прыжки на месте (Спорт).emotecraft"
+hash = "af90810030c2c3d6d2cc1f9a68a012a248cf3f3e24263b013d8a047997ecd290"
+
+[[files]]
+file = "emotes/Прыжок в пол.emotecraft"
+hash = "d6c639a5f88b6bca0b6f07dc61b64fe13ae730b752f49f01225bf168a89eba91"
+
+[[files]]
+file = "emotes/Пугливая походка (Передвижение).emotecraft"
+hash = "7de32574b680ec470e8c7fc0d1dcee906b675c366368c5131ed62c32cd37fd81"
+
+[[files]]
+file = "emotes/Пьяно упасть.emotecraft"
+hash = "81dc899bf8c49cf9b86522bae4824e37be6ca704d842e337a6b147067af6f1a0"
+
+[[files]]
+file = "emotes/Разговаривать по телефону.emotecraft"
+hash = "cc3b42c53c1de7d4dacb2eb9a9f75bdfc89068e165a671deadfeba86657f7fca"
+
+[[files]]
+file = "emotes/Разговаривать у барной стойки.emotecraft"
+hash = "cd7c7c043953443a8efeff2644c353e30e73e5133708428a550d503c10a5aebd"
+
+[[files]]
+file = "emotes/Разговаривать.emotecraft"
+hash = "fe464e7762067f15395d01617109bac8b6170418d61359402e229464425fdaa1"
+
+[[files]]
+file = "emotes/Рассматривать цветы (Природа).emotecraft"
+hash = "9225416e1beab4e2f4c506349a609fbab224b208cce693cdcd2e066779944750"
+
+[[files]]
+file = "emotes/Рассмотреть предмет.emotecraft"
+hash = "bb0ecf4c1386f3203fd13709dd4a3a63630e215131fb928d6918f6dd14031b1b"
+
+[[files]]
+file = "emotes/Руки в отпуск (Танец).emotecraft"
+hash = "cada069b3ab860dc042d9d6016f89ee365fd25d1df07139b0b3c8ae125c2ee0f"
+
+[[files]]
+file = "emotes/Руки вверх.emotecraft"
+hash = "a53a137d64da4bc20a44a833fdc72f74bb3b459ab47a4c30d399401234d7448d"
+
+[[files]]
+file = "emotes/Руки за спину.emotecraft"
+hash = "79e655a07d78e3a1ec35ba567c7888feaa69495936672209312997fdf8e53945"
+
+[[files]]
+file = "emotes/Руки на пояс.emotecraft"
+hash = "e9fa6a431f280d58f1f505d1481717e28e6204d537a79bb9e0ae4a3f14f1e360"
+
+[[files]]
+file = "emotes/Руку на сердце.emotecraft"
+hash = "aa97360408b272b91a5bc6de52aa1c1ee3185bd410d2f38f27638200f14fb18c"
+
+[[files]]
+file = "emotes/Селфи.emotecraft"
+hash = "8b5a13bda7739dfbd7cab8e46fea8b5c07df208e06f7cf603171576b1e1bd093"
+
+[[files]]
+file = "emotes/Сесть как босс.emotecraft"
+hash = "3b566a491f72fdb115ba7e80178c8340c1822e2e4361c48a0f790e6d7d6dc679"
+
+[[files]]
+file = "emotes/Сесть как гений.emotecraft"
+hash = "f66aaa34be700ad3582922381a53134a16758295055e2194b9d7c0d55f0e3eb5"
+
+[[files]]
+file = "emotes/Сесть как гопник.emotecraft"
+hash = "22f7ee4e5aa43ec0ef9af827f740615972c44e64c84bd72bfdf79b75629cd9c0"
+
+[[files]]
+file = "emotes/Сесть сложа руки.emotecraft"
+hash = "e4889ec85e7d1b87707df17282d30117fee5e551860b64b42a59447fdd01208b"
+
+[[files]]
+file = "emotes/Сидеть с руками на коленях.emotecraft"
+hash = "13a981b46a7b96c102ef0b4b53b2369071d5ee8ad374bb14678643296e910905"
+
+[[files]]
+file = "emotes/Сидеть с руками назад.emotecraft"
+hash = "e3794a8e84ff8f0010bf6ff3de928238321b6454ff99a1c4fdabb83273939c0f"
+
+[[files]]
+file = "emotes/Сидеть.emotecraft"
+hash = "a141c2a0005ae53c9089e00435a17532388b8c9b3d54e7f62a3a2447eb489f9e"
+
+[[files]]
+file = "emotes/Скручивания (Спорт).emotecraft"
+hash = "6c6281f8f8f67dd97fff37f1bb0e91a0e0155a7adae8a201272ffe020dc92c96"
+
+[[files]]
+file = "emotes/Смотреть в лупу.emotecraft"
+hash = "ef2cb263dccb6bca68654015d3a8bf539b9091fe21c14df5a599438b4cb473ea"
+
+[[files]]
+file = "emotes/Странно выстрелить.emotecraft"
+hash = "f36169e89e38bf61ec95e8491a803f3d49dff460296cd274212c23f7ad49be10"
+
+[[files]]
+file = "emotes/Странный танец (Танец).emotecraft"
+hash = "092fb65f4e82d18e8a78fd30f193fa53848ebb089979d5117519f579d1f8e6d9"
+
+[[files]]
+file = "emotes/Страх.emotecraft"
+hash = "7eb390c2240fd55d214e7a38682fea378577bfec0c2598cb8a8c423b67788620"
+
+[[files]]
+file = "emotes/Стук ногой (Танец).emotecraft"
+hash = "d90802193f0abcd8194be09e9179d844e03ebe0395ab4ab14e2d42b370c81683"
+
+[[files]]
+file = "emotes/Стыдиться.emotecraft"
+hash = "5645833f11df1ce72993196c6a2574d4ad4423625ef5ac275808a6df4ff1871c"
+
+[[files]]
+file = "emotes/Т-Поза.emotecraft"
+hash = "4f80e4f6edccbaa059b231102d570e5c999482bed2b0bb6db52d0fde0c91b2d6"
+
+[[files]]
+file = "emotes/Та-дам (1 Вариант).emotecraft"
+hash = "9b9b2b8620762851a060637d8c64b3b75a544777f02f10c60a67ba12a6accd3d"
+
+[[files]]
+file = "emotes/Та-дам (2 Вариант).emotecraft"
+hash = "479f92982ebfaf049f0c4c0eebcb902b4e3fead1719f0dde90f3ba511c23791b"
+
+[[files]]
+file = "emotes/Твёрк (Танец).emotecraft"
+hash = "e29115964842e758d41a3b4226c4cf7f24f895e845c167a5b98f33d43145830f"
+
+[[files]]
+file = "emotes/Тихо разговаривать.emotecraft"
+hash = "64a9fb8981aeb655b84c65ee4b0e0b2148a317c0709b976a4383a5d8e4db8eee"
+
+[[files]]
+file = "emotes/Трахать.emotecraft"
+hash = "b86fbb9249ed0ee175d760e0835d97dbc751fadaef64da0fc86ec5123194996a"
+
+[[files]]
+file = "emotes/Уважительное приветствие.emotecraft"
+hash = "1b4bc0f61236969d79fde06c98fff372a0c49c3ecd1b7442415f61792e3e720f"
+
+[[files]]
+file = "emotes/Удачная поза.emotecraft"
+hash = "4088ed4f2a504042d1b9d85ce246d7a6eb1220f1b34abfdf5fa95202f145bbf0"
+
+[[files]]
+file = "emotes/Указать.emotecraft"
+hash = "1bed7bc6f200e088a37bef74c2e504944db4f83c453c2f6b1586867a94d4c682"
+
+[[files]]
+file = "emotes/Умереть ударом об стену.emotecraft"
+hash = "9ada32cbfba821a1fb744cdf336bebc3ab3cb0dedf3a8b54fa73e1c7c8d8696d"
+
+[[files]]
+file = "emotes/Умереть.emotecraft"
+hash = "bbbd017b13fa144faec162a717ea78abf7c1c8146e7cf2597684b9ce3cff6fbf"
+
+[[files]]
+file = "emotes/Флосс (Танец).emotecraft"
+hash = "bebd8c3b2661d870d82611ad6bcda5b0f87b2a11663145666622b42c5a3f5607"
+
+[[files]]
+file = "emotes/Фэйспалм.emotecraft"
+hash = "4b8584d867c70e56c26e58e059b37fb437d3995560552a5d68c21d0b72a6fe2c"
+
+[[files]]
+file = "emotes/Хайп (Танец).emotecraft"
+hash = "9b6b3b9d7268e0c886f231675e6ca6adbbf9e7756e1dec838829c5fe646fba2f"
+
+[[files]]
+file = "emotes/Чихнуть.emotecraft"
+hash = "6d58cc7e245a97df793f1e1ac4b65ca953fcdb10abe054299a2a922e4d8b2070"
+
+[[files]]
+file = "emotes/Шпагат (Спорт).emotecraft"
+hash = "614da82c8e107276824cbef94830aa54397a82e70705de0d3350795efdc16e94"
+
+[[files]]
+file = "emotes/Элегантно сидеть.emotecraft"
+hash = "b3781d450549a8d67a83422bd377aaf6f61718176db931255945f99747d55c03"
+
+[[files]]
 file = "mods/advancement-plaques.pw.toml"
 hash = "f52db67c560c6f4824f8bba1ac5efc3601c6699f13593277ae64a1143db9050b"
 metafile = true
