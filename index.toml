@@ -793,6 +793,106 @@ file = "config/exposure-server.toml"
 hash = "a4e7d2d6bac537024dda0a613d6edfbb114cb4971e692e010cf5a43cb743e675"
 
 [[files]]
+file = "config/fancymenu/assets/lacabane.png"
+hash = "c2c30af63488cc6795da9941e4b12551faa95704d17ce2f6ab30219fb6cad410"
+
+[[files]]
+file = "config/fancymenu/assets/logoo.png"
+hash = "e5acfe18444236d389579f4d7fb1d055d7970fa48723d8f3183a47e87a985bed"
+
+[[files]]
+file = "config/fancymenu/assets/ode.ogg"
+hash = "84c3259925e2bdb73a999072b04bd0c1500636e7c3fef62b8b0720322f62161e"
+
+[[files]]
+file = "config/fancymenu/assets/panel_beige.png"
+hash = "4bfe574ccae2e09c32a667f456f714a5c705a594068dd99a4cfa49815a6c1c4f"
+
+[[files]]
+file = "config/fancymenu/assets/panel_brown.png"
+hash = "cee150c027a65cd2933d18c7d86083bd7713d7f792037299a9c6561811c9fba7"
+
+[[files]]
+file = "config/fancymenu/assets/stup.ogg"
+hash = "68209d27cc879248608d6cec880d86a28bd9f021bf4d07fd93603cada2f21aab"
+
+[[files]]
+file = "config/fancymenu/assets/sunset-shader.1920x1080.mp4"
+hash = "0ab6328ea524db262f19a0a833e018d35ebe1ecf0cb8eac0b0e679b0693aa83b"
+
+[[files]]
+file = "config/fancymenu/assets/tame.ogg"
+hash = "ff5c8ec7f8921c2b7659820fb5b892bbcd63de60ddc235b3c514376de4aac122"
+
+[[files]]
+file = "config/fancymenu/custom_gui_screens.txt"
+hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
+
+[[files]]
+file = "config/fancymenu/customization/title_screen_layout.txt"
+hash = "94a073f21935dff98e1c7b7848a86f9068e358a5362687b885538138a2f3ccf7"
+
+[[files]]
+file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
+hash = "051d700ea7ff1bd626063d60f9a9cd65a0af1fed5903706d1e70fce20bcb2495"
+
+[[files]]
+file = "config/fancymenu/legacy_checklist.txt"
+hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "9280868809de8db44ee1b70d34589b2f891b5dc3e6e64bad031c61cafcf3db8e"
+
+[[files]]
+file = "config/fancymenu/ui_themes/cherry_blossom.json"
+hash = "993c16664fe2d1b9e8ad107bf1c19c1dbb244729c403ed058ca2e54616dc5452"
+
+[[files]]
+file = "config/fancymenu/ui_themes/cozy_campfire.json"
+hash = "1e7505231b9d99e6315845043ce810dfc7004ce1d8f5a4ceddb4ecb96c03ac50"
+
+[[files]]
+file = "config/fancymenu/ui_themes/dark.json"
+hash = "ca080a805352af88f9cb67dd3e1714a0492d225bc3d69bab09be2285c8d84fe3"
+
+[[files]]
+file = "config/fancymenu/ui_themes/dark_high_contrast.json"
+hash = "54316a2b309ddb472b9133f8ccb8694dce9b57be6ebcfb3c2e9d1bbfdade3f26"
+
+[[files]]
+file = "config/fancymenu/ui_themes/light.json"
+hash = "a05e95f7b62f338049fe0045d9a6a50060d3aba52d5ab83ac1ed6ff55cac1153"
+
+[[files]]
+file = "config/fancymenu/ui_themes/light_high_contrast.json"
+hash = "7c96ba2f2cb4d59d20eaf88960de7a9308ce8a3460c4e1757e07c42e174ea65a"
+
+[[files]]
+file = "config/fancymenu/ui_themes/pumpkin_soup.json"
+hash = "7c6a5d5b19e53ca2f88371c2e867f51339b045697aab29864df5877a6bba9311"
+
+[[files]]
+file = "config/fancymenu/ui_themes/purple_void.json"
+hash = "fa63577441fd576ebac90ecf06b7ded376cbf80ca5103d398bc9a73a25c6c2c0"
+
+[[files]]
+file = "config/fancymenu/ui_themes/spooky_season.json"
+hash = "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
+
+[[files]]
+file = "config/fancymenu/user_variables.db"
+hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
+
+[[files]]
+file = "config/fancymenu/video_element_controller_metas.json"
+hash = "3102b458b1e51a6717240c219e3f227e8bf18b8451522b33e109fd3ee524c3bc"
+
+[[files]]
 file = "config/farmersdelight-client.toml"
 hash = "a8cdc0376674d522d92d977cac5800d00c6f70ea62ea83dea59595fb232b8e3e"
 
