@@ -854,7 +854,7 @@ hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "9280868809de8db44ee1b70d34589b2f891b5dc3e6e64bad031c61cafcf3db8e"
+hash = "13c3bcd240c66cf8a905b4dea11da33414d7e1d0681b0dba81fbb1f17b192255"
 
 [[files]]
 file = "config/fancymenu/ui_themes/cherry_blossom.json"
