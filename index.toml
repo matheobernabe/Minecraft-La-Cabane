@@ -838,11 +838,11 @@ hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
-hash = "9f0ada5a7f0193d2d717d1c1736f545f5235c2597213731493b97488617ebbf2"
+hash = "03cd079359767f359f7af63467f365422faa833e8d8927569f0e15b6351ac86a"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
-hash = "12917a3ac36b013e765e693a601e7e9ff2c85a9da3ff332a26a28ce3b9cfbc45"
+hash = "c62a3b48483da6cbbdcb4e2ab66d4eb31cd398435880a0c3df852f0974bcf3fd"
 
 [[files]]
 file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
@@ -854,7 +854,7 @@ hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "13c3bcd240c66cf8a905b4dea11da33414d7e1d0681b0dba81fbb1f17b192255"
+hash = "9280868809de8db44ee1b70d34589b2f891b5dc3e6e64bad031c61cafcf3db8e"
 
 [[files]]
 file = "config/fancymenu/ui_themes/cherry_blossom.json"
