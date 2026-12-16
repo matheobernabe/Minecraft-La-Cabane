@@ -7758,6 +7758,11 @@ hash = "7b9204de0626ccbcb91201c16427cf5bc70e5990e35fe553d4709794f3b21776"
 metafile = true
 
 [[files]]
+file = "mods/drippy-loading-screen.pw.toml"
+hash = "cabd578fee6a82cd569a918c99ac7621ccb3a28fb75f8e29b3c12795f91356c5"
+metafile = true
+
+[[files]]
 file = "mods/easy-npc-config-ui.pw.toml"
 hash = "f2923108cb998774ac0fc59c58773818f21f9dfd4fdc94033a96b910d08f38db"
 metafile = true
