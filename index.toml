@@ -729,14 +729,6 @@ file = "config/doggytalents-dog_custom_skins_client.toml"
 hash = "8707588249f22525d1af5a1627f4c62b6a98b6df109e02f0906d8d8624670790"
 
 [[files]]
-file = "config/emotecraft.json"
-hash = "8cfb42df2afa3b8aed623ab5ad0310181693831f55f092ebcef87b299ccc03e6"
-
-[[files]]
-file = "config/emotecraft_emote_map.json"
-hash = "0ce5a209870e0673c14f68d4581de2cefc67a3c37aa7071c943b711a69835775"
-
-[[files]]
 file = "config/enchdesc.json"
 hash = "7116b95a9b6797af8db84e410a2ca2fdf6f813461e37cd04bff5af933f31567b"
 
@@ -7544,7 +7536,7 @@ metafile = true
 
 [[files]]
 file = "mods/cataclysm-abyssal-update.pw.toml"
-hash = "02e3d3e264b87d152933ffaf29d678604773cd6747a63ff0983b3f516cb6b299"
+hash = "28839a551f2e0b25cda0db5998b8fa4dbe1c9e3566f6bbfdc0c9fa1eb573c7cc"
 metafile = true
 
 [[files]]
@@ -7914,7 +7906,7 @@ metafile = true
 
 [[files]]
 file = "mods/handyphone.pw.toml"
-hash = "23532beaf96ebef902bba57ac6647218f529102977d42a56f9aa9a8d5c17575e"
+hash = "c3f57eeabb3b5871f18d8114e1c49ad322ed821e45382881cce10b68f0ef483f"
 metafile = true
 
 [[files]]
@@ -8169,7 +8161,7 @@ metafile = true
 
 [[files]]
 file = "mods/minecolonies.pw.toml"
-hash = "e346488712778f2cb86d2174d51a9825bc451197ab1df01330e42c1873a50796"
+hash = "448d60d2bcfc4d9c4e8c223687ba8f4386e35fe3c975b0baa1fbad5455461fce"
 metafile = true
 
 [[files]]
