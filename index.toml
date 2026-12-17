@@ -729,6 +729,10 @@ file = "config/doggytalents-dog_custom_skins_client.toml"
 hash = "8707588249f22525d1af5a1627f4c62b6a98b6df109e02f0906d8d8624670790"
 
 [[files]]
+file = "config/drippyloadingscreen/options.txt"
+hash = "146b5cd8fd0ecb3ceb58921ef23186e6f73d422411d68c418ed2e2a184f64f59"
+
+[[files]]
 file = "config/enchdesc.json"
 hash = "7116b95a9b6797af8db84e410a2ca2fdf6f813461e37cd04bff5af933f31567b"
 
@@ -785,6 +789,10 @@ file = "config/exposure-server.toml"
 hash = "a4e7d2d6bac537024dda0a613d6edfbb114cb4971e692e010cf5a43cb743e675"
 
 [[files]]
+file = "config/fancymenu/assets/firstframe.png"
+hash = "f64f86e66bf57cb590428a234b667d009e4603482487f04b3a41a91241aebb06"
+
+[[files]]
 file = "config/fancymenu/assets/lacabane.png"
 hash = "c2c30af63488cc6795da9941e4b12551faa95704d17ce2f6ab30219fb6cad410"
 
@@ -830,7 +838,19 @@ hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
 
 [[files]]
 file = "config/fancymenu/customizablemenus.txt"
-hash = "03cd079359767f359f7af63467f365422faa833e8d8927569f0e15b6351ac86a"
+hash = "6600aaecb0ac08108deea7752335787081a9454d28e8e601dfe7ff7155268267"
+
+[[files]]
+file = "config/fancymenu/customization/connect_screen.txt"
+hash = "2cc5994e40614be582ceb0e91654e72c7d00e36989acbbb39dc18a552bdade24"
+
+[[files]]
+file = "config/fancymenu/customization/loading_screen.txt"
+hash = "4ddad98bef0d01b99d7029d8a769bda7e74641734eaa2b53f9100dd829f3d670"
+
+[[files]]
+file = "config/fancymenu/customization/options_screen_layout.txt"
+hash = "dfe05969d58d4e221303a63e1f6359ad051a8a422fbc2f964530f6648838ed78"
 
 [[files]]
 file = "config/fancymenu/customization/title_screen_layout.txt"
@@ -846,7 +866,7 @@ hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
 
 [[files]]
 file = "config/fancymenu/options.txt"
-hash = "13c3bcd240c66cf8a905b4dea11da33414d7e1d0681b0dba81fbb1f17b192255"
+hash = "eebdf2cf5b5cc551408d7c2ee38e67518edb136624ec3fc93da2de86810d8fc7"
 
 [[files]]
 file = "config/fancymenu/ui_themes/cherry_blossom.json"
@@ -890,7 +910,7 @@ hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
 
 [[files]]
 file = "config/fancymenu/video_element_controller_metas.json"
-hash = "3102b458b1e51a6717240c219e3f227e8bf18b8451522b33e109fd3ee524c3bc"
+hash = "4f2e10250da62b8c19d46afbb462697f3a527b03f4ad770f157515bf24b6e91c"
 
 [[files]]
 file = "config/farmersdelight-client.toml"
