@@ -1,0 +1,13 @@
+name = "Simple Nicknames"
+filename = "simplenicknames-1.21.1-neoforge-0.10.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EmdnQtis/versions/am1VougE/simplenicknames-1.21.1-neoforge-0.10.0.jar"
+hash-format = "sha512"
+hash = "51f7e9159c2ac142a4d7a516ff43c6e6f449872a129de86a6b2bc88bcbeebbdfbdde10a164c01478a6d29a1103a5116f2e21717d2bc655c606dd4544a7e0ce4e"
+
+[update]
+[update.modrinth]
+mod-id = "EmdnQtis"
+version = "am1VougE"

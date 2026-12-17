@@ -8340,6 +8340,11 @@ hash = "b66eafdfececfbf620287485b229d72ae613dc4766e23879e590bb8508acfc4a"
 metafile = true
 
 [[files]]
+file = "mods/simple-nicknames.pw.toml"
+hash = "6c01b97d93db650e796061fdb5776e7a87486c4132bc090a70e2c745b65d50e8"
+metafile = true
+
+[[files]]
 file = "mods/simple-radio.pw.toml"
 hash = "70f1224ac5fa901ea0d6466d096e80b310c3d1915bb4983e37189e89836de321"
 metafile = true
